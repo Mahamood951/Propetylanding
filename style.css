@@ -1,0 +1,492 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    
+width: 1500px;
+height: 3530px;
+background: rgba(255, 255, 255, 1);
+position: relative;
+}
+
+
+.menu{
+    /* Menu */
+width: 1500px;
+height: 70px;
+color: rgba(0, 0, 0, 1);
+padding-left: 70px;
+padding-right:75px;
+display: flex;
+flex-direction:row;
+align-items: center;
+
+}
+.text{
+Width: 118px;
+Height: 36px;
+
+color:rgba(0, 0, 0, 1);
+
+
+}
+.Frame3{
+/* Frame 3 */
+width: 100px;
+height: 20.59px;
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+margin-left:70px;
+color:rgba(0, 0, 0, 1);
+}
+.Frame4{
+    /* Frame 4 */
+width: 386px;
+height: 24px;
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+margin-left: 199px;
+color:rgba(0, 0, 0, 1);
+
+
+}
+.icon{
+    /* Icon */
+width: 18px;
+height: 18px;
+border: 2px solid rgba(0, 0, 0, 1);
+margin-left: 464px;
+}
+.header{
+width: 1365px;
+height: 600px;
+angle: 0 deg;
+opacity: 1;
+ margin-left: 68px;
+  margin-right: 67px;
+  
+
+
+
+}
+.skyhaus-residence{
+
+    display:flex;
+} 
+.skyhaus-content{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 130px;
+    padding-left: 115px;
+    padding-right: 115px;
+    }
+.skyhaus-info{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+.heading{
+
+width: 376px;
+height: 46px;
+margin-top:56px;
+margin-left: 115px;
+angle: 0 deg;
+opacity: 1;
+font-family: Poppins;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 38px;
+leading-trim: NONE;
+line-height: 46px;
+letter-spacing: 0%;
+text-transform: capitalize;
+ background: transparent;
+  color: #000000;
+
+}
+.Property-description{
+
+    width: 445px;
+height: 141px;
+margin-left: 115px;
+
+
+angle: 0 deg;
+opacity: 1;
+font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+leading-trim: NONE;
+line-height: 25px;
+letter-spacing: 0%;
+ background: transparent;
+  color: #000000;
+
+}
+.frame7{
+    
+    width: 560px;
+height: 555px;
+margin-top: 53px;
+angle: 0 deg;
+opacity: 1;
+}
+.property-features{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-left :115px;
+    gap: 14px;
+    margin-top:30px;
+}
+.top-row,.bottom-row{
+    display: flex;
+    flex-direction: row;
+    gap:15px;
+}
+.feature img{
+ width: 215px;
+height: 67px;
+angle: 0 deg;
+opacity: 1;
+}
+.feature-line{
+    width: 445px;
+height: 0px;
+angle: 0 deg;
+opacity: 1;
+
+}
+.property-highlight{
+ position: absolute;
+    width: 371px;
+height: 46px;
+top: 1397px;
+left: 195px;
+angle: 0 deg;
+opacity: 1;
+font-family: Poppins;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 38px;
+leading-trim: NONE;
+line-height: 46px;
+letter-spacing: 0%;
+text-transform: capitalize;
+color: #000000;
+}
+.Property-description1{
+    position: absolute;
+    width: 560px;
+height: 75px;
+top: 1379px;
+left: 758px;
+angle: 0 deg;
+opacity: 1;
+font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+leading-trim: NONE;
+line-height: 25px;
+letter-spacing: 0%;
+color: #000000;
+}
+.Frame15{
+    position: absolute;
+    width: 1205px;
+height: 450px;
+top: 1497px;
+left: 147px;
+angle: 0 deg;
+opacity: 1;
+gap: 40px;
+}
+.Frame16{
+    position: absolute;
+    width: 1500px;
+height: 550px;
+top: 2014px;
+angle: 0 deg;
+opacity: 1;
+}
+.ourteam-heading{
+position: absolute;
+ width: 191px;
+height: 46px;
+top: 2614px;
+left: 184px;
+angle: 0 deg;
+opacity: 1;
+font-family: Poppins;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 38px;
+leading-trim: NONE;
+line-height: 46px;
+letter-spacing: 0%;
+text-transform: capitalize;
+color: #000000;
+}
+.Frame26{
+position: absolute;
+width: 648px;
+height: 412px;
+top: 2710px;
+left: 183px;
+angle: 0 deg;
+opacity: 1;
+gap: 50px;
+}
+.message{
+position: absolute;
+width: 392px;
+height: 147px;
+top: 2614px;
+left: 892px;
+angle: 0 deg;
+opacity: 1;
+font-family: Poppins;
+font-weight: 500;
+font-style: Medium;
+font-size: 25px;
+leading-trim: NONE;
+line-height: 49px;
+letter-spacing: 0%;
+color: #000000;
+}
+.Name{
+position: absolute;
+width: 391.0626525878906px;
+height: 51px;
+top: 2785px;
+left: 892px;
+angle: 0 deg;
+opacity: 1;
+gap: 2px;
+}
+.Email{
+position: absolute;
+width: 391.0626525878906px;
+height: 51px;
+top: 2851px;
+left: 892px;
+angle: 0 deg;
+opacity: 1;
+gap: 2px;
+}
+.Telephone{
+position: absolute;
+width: 391.0626525878906px;
+height: 51px;
+top: 2917px;
+left: 892px;
+angle: 0 deg;
+opacity: 1;
+gap: 2px;
+}
+.Title{
+position: absolute;
+width: 391.0626525878906px;
+height: 51px;
+top: 2983px;
+left: 893px;
+angle: 0 deg;
+opacity: 1;
+gap: 2px;
+}
+.send-button{
+position: absolute;
+width: 186px;
+height: 49px;
+top: 3072px;
+left: 893px;
+angle: 0 deg;
+opacity: 1;
+border-width: 1px;
+gap: 10px;
+padding-right: 75px;
+padding-left: 75px;
+}
+.Frame34{
+position: absolute;
+width: 1500px;
+height: 337px;
+top: 3197px;
+angle: 0 deg;
+opacity: 1;
+}
+/* mobile override section*/
+@media (max-width:768px) {
+    body{
+        width:100%;
+        padding:0;
+        margin:0;
+        overflow-x: hidden;
+    }
+    .menu{
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction:row;
+        width: 100%;
+        max-width: 768px;
+        height: auto;
+        padding: 0 16px;
+        gap: 40px;
+        justify-content:center;
+        align-items: center;
+        box-sizing: border-box;
+    }
+    .text{
+        display: flex;
+        flex-direction: row;
+        margin-left: 0;
+    }
+    .Frame3{
+        display: flex;
+        flex-direction: row;
+        margin-left:0;
+    }
+    .Frame4{
+        display:flex;
+        flex-direction: row;
+        margin-left: 0;
+    }
+    .icon{
+        display: flex;
+        flex-direction: row;
+        margin-left: 0;
+    }
+    
+    .header{
+        width:100%;
+        height: auto;
+        margin-left:0;
+        margin-right: 0;
+        box-sizing: border-box;
+    }
+    .header img{
+        width:100%;
+        max-width: 768px;
+        height: auto;
+    }
+    .skyhaus-content{
+        flex-direction:column;
+        gap:40px;
+        padding:0;
+    }
+    .skyhaus-info{
+        margin-left: 0;
+    }
+    .heading,.Property-description{
+        margin-left: 0;
+    }
+    .Property-description{
+        width: 100%;
+    }
+    .property-highlight,
+     .Property-description1 {
+      position:static;
+      margin-top: 30px;
+      margin-left:0;
+      box-sizing: border-box; /* or whatever spacing you need */
+    }
+    .Property-description1{
+        width:100%;
+    }
+    .property-features{
+        margin-left:0;
+        padding:016px;
+        align-items:stretch;
+    }
+    .top-row,.bottom-row{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+    .feature img{
+        width:100%;
+        max-width: 215px;
+        height:auto;
+    }
+    .Frame15{
+        position:static;
+        width: 100%;
+        height:auto;
+        margin-top:30px;
+        box-sizing: border-box;
+        gap: 20px;
+    }
+    .Frame15 img{
+      width: 100%;
+      max-width:650px;
+      height: auto;
+      
+    }
+    .Frame16{
+        position: static;
+        top: auto;
+        margin-top:30px;
+        width: 100%;
+        height: auto;
+        padding: 0 16px;
+        box-sizing: border-box;
+    }
+    .Frame16 img{
+        width:100%;
+        max-width: 768px;
+        height: auto;
+        display: block;
+    }
+    .ourteam-heading{
+        position:static;
+        margin-top: 30px;
+    }
+    .Frame26{
+        position: static;
+        width:100%;
+        display:block;
+        margin-bottom: 20px;
+    }
+    .Frame26 img{
+        max-width: 580px;
+        height: auto;
+        
+    }
+    .message{
+        position: static;
+        width: 100%;
+        
+        height: auto;
+        margin-bottom: 20px;
+    }
+    .Name,.Email,.Telephone,.Title,.send-button{
+        position: static;
+        width: 100%;
+        max-width: 350px;
+        
+    }
+    .send-button{
+        margin-top: 20px;
+    }
+    .Frame34{
+        position: static;
+        width: 100%;
+        margin-top: 30px;
+    }
+    .Frame34 img{
+        width:100%;
+        max-width: 768px;
+        height: auto;
+    }
+    
+    
+}
